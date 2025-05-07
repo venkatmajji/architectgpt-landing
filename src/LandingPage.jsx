@@ -57,7 +57,7 @@ export default function LandingPage() {
         <div className="max-w-3xl mx-auto">
           <iframe
             className="w-full aspect-video rounded-xl shadow-lg"
-            src="https://www.youtube.com/watch?reload=9&v=h7zb0Y2eoUQ&feature=youtu.be"
+            src="https://www.youtube.com/embed/h7zb0Y2eoUQ?si=LP4WYWQX-Ucye3EX"
             title="ArchitectGPT Demo"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
